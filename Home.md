@@ -1,4 +1,4 @@
-## Wiki del vocabulario de Biicleta Pública
+## Wiki del vocabulario de Bicicleta Pública
 
 Dentro de la actuación sobre datos abiertos del proyecto "Plataforma de Gobierno Abierto, Colaborativa e Interoperable" se ha desplegado este espacio de trabajo con la finalidad de exponer el trabajo realizado durante todas las etapas involucradas en el desarrollo del vocabulario.
 
