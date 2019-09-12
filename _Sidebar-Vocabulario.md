@@ -1,7 +1,7 @@
 ##  Especificación
 
 ### Casos de Uso e Historias de Usuario
-* [Caso de uso 1: La bicicleta pública como medio de transporte](https://github.com/CiudadesAbiertas/vocab-transporte-bicicleta-publica/wiki/Caso-de-uso-1:--La-bicicleta-pública-como-medio-de-transporte)
+* [Caso de uso 1: La bicicleta pública como medio de transporte](https://github.com/CiudadesAbiertas/vocab-transporte-bicicleta-publica/wiki/Caso-de-uso-2:--Mantenimiento-del-sistema-de-bicicleta-p%C3%BAblica)
 
 * [Caso de uso 2: Mantenimiento del sistema de bicicleta pública](https://github.com/CiudadesAbiertas/vocab-transporte-bicicleta-publica/wiki/Caso-de-uso-2:--Mantenimiento-del-sistema-de-bicicleta-p%C3%BAblica)
 
